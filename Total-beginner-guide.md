@@ -5,7 +5,7 @@
 
 #### This guide will explain the simplest step-by-step method to get your Pico running, assuming that you are using a **Windows** computer
 
-![Pico](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-in-hand.webp)
+![Hand holding a Pico](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-in-hand.webp)
 
 Let's start with the prerequisites.
 * ±15 minutes
@@ -26,7 +26,7 @@ _Node.js is an app that runs javascript without a browser. This helps us create 
 _Kalumajs is an "operating system" for the Pico. It enables the Pico to run javascript code_
 
 1. Look at the Pico and find the tiny white **BOOTSEL** button
-![BOOTSEL location](https://kalumajs.org/images/pico-bootsel.png)
+![BOOTSEL location](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/bootsel-here.webp)
 1. Press and hold down the BOOTSEL button, while plugging in the USB cable into the Pico
     1. Now you can release the button
 1. The "device connected" sound should have played. In Windows, open "File Explorer"

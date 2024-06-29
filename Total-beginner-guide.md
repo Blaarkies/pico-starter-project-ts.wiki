@@ -5,7 +5,7 @@
 
 #### This guide will explain the simplest step-by-step method to get your Pico running, assuming that you are using a **Windows** computer
 
-[//]: # (TODO: add 'pico-in-hand.png' here)
+![Pico](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-in-hand.webp)
 
 Let's start with the prerequisites.
 * ±15 minutes
@@ -39,7 +39,7 @@ _Kalumajs is an "operating system" for the Pico. It enables the Pico to run java
     1. The Pico is now restarting itself with kalumajs
 1. The Pico can now run javascript code
 
-[//]: # (TODO: add 'flashing-kalumajs.gif' here)
+![Flashing Kalumajs](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/flashing-kalumajs.gif)
 
 _Alternatively, follow the steps at [kalumajs](https://kalumajs.org/#installation)_
 
@@ -57,7 +57,7 @@ _The project folder uses Node.js to send your program into the Pico_
     1. This takes about a minute to complete. It automatically downloads any code libraries that are used by the project
 1. The project is now setup and ready
 
-[//]: # (TODO: add 'running-project.gif' here)
+![Running the project](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/running-project.gif)
 
 ## Flashing the Pico
 _Flashing means to upload a new program onto the Pico's memory chip_
@@ -70,7 +70,7 @@ _Flashing means to upload a new program onto the Pico's memory chip_
         > Temperature:   21.52 °C <br>
         > Potentiometer: ###************
         1. The Pico's green light should also be blinking
-        1. [//]: # (TODO: add 'blink.gif' here)
+        1. ![Blinking LED](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/blink.gif)
     1. To stop the terminal running, press "Control + Z"
 1. The Pico will now run this program every time it is powered up. 
     1. It can also be powered without a computer, by plugging it into a USB charger instead
@@ -83,7 +83,7 @@ _Flashing means to upload a new program onto the Pico's memory chip_
 1. Open up the file called "**main.ts**"
     1. It is a type of text file, but Windows might not know what app to use to open a "**.ts**" file. Let it use "**Notepad**" for now
          1. If you are already familiar with [VS Code](https://code.visualstudio.com) or other IDEs, rather use that
-    1. [//]: # (TODO: add 'maints.png' here)
+    1. ![Main TS file](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/maints.webp)
 1. The "main.ts" file is the program that the Pico runs
 1. Modify or rewrite it with your own code
     1. Select all code in the file (press Control + A) and then delete that
@@ -114,5 +114,5 @@ _Flashing means to upload a new program onto the Pico's memory chip_
 * The use of repo zip files, notepad, etc. is intentional to simplify the process. New programmers don't have git installed to fork clone the repo into a local dev environment
 
 
-
+![Pico pin out diagram](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-pinout.webp)
 

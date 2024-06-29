@@ -14,7 +14,7 @@ Let's start with the prerequisites.
 ## Install Node.js
 _Node.js is an app that runs javascript without a browser. This helps us create the final javascript file that goes onto the Pico_
 
-1. Go to Node.js at https://nodejs.org
+1. Go to Node.js at [https://nodejs.org](https://nodejs.org)
 1. Click on "**Download Node.js (LTS)**"
 1. When the download is complete, go to the file (it is named something like "**node-v20.13.1-x64.msi**")
 1. Run this file to install Node.js

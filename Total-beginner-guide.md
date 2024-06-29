@@ -104,6 +104,9 @@ _Flashing means to upload a new program onto the Pico's memory chip_
 * [Introduction to Javascript](https://www.codecademy.com/learn/introduction-to-javascript). Learn JS as your first programming language
 * The pico-starter-project-ts is actually a **TypeScript** project, but you can use Javascript in it without any issues. Only after you are comfortable with programming in Javascript, should you begin learning Typescript
 
+![Pico pin out diagram](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-pinout.webp)
+
+
 #### _The end_
 ---
 
@@ -114,6 +117,4 @@ _Flashing means to upload a new program onto the Pico's memory chip_
 * The use of repo zip files, notepad, etc. is intentional to simplify the process. New programmers don't have git installed to fork clone the repo into a local dev environment
     * Experienced devs can of course try out other sets of tools such as Deno / Bun instead of Node.js, replacing internal libraries, or modifying build scripts
 
-
-![Pico pin out diagram](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-pinout.webp)
 

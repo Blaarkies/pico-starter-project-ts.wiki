@@ -112,6 +112,7 @@ _Flashing means to upload a new program onto the Pico's memory chip_
 * You should have stopped reading at the title of this guide. But thanks for reviewing this in any case
 * Most of this guide has been simplified and contains technicalities. The intention is to provide a low barrier to entry for people new to programming. However, if you found something that could be improved, please let me know through the GitHub **Issues** tab
 * The use of repo zip files, notepad, etc. is intentional to simplify the process. New programmers don't have git installed to fork clone the repo into a local dev environment
+    * Experienced devs can of course try out other sets of tools such as Deno / Bun instead of Node.js, replacing internal libraries, or modifying build scripts
 
 
 ![Pico pin out diagram](https://github.com/Blaarkies/pico-starter-project-ts/blob/main/storage/wiki/pico-pinout.webp)

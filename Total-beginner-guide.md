@@ -1,5 +1,3 @@
-# Total beginner guide
-
 ### Stay here if you have no understanding of jargon words such as Git, builds, "Node.js" or flashing
 <br>
 
